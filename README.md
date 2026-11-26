@@ -1,4 +1,4 @@
-# GAP-NN-LAD: Global Average Pooling Nearest Neighbor Logical Anomaly Detection
+# GAP-LAD: Global Average Pooling Logical Anomaly Detection
 
 Steps to run:
 1. ensure that you have MVTecLOCO AD dataset available
